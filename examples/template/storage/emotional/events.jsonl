@@ -1,0 +1,2 @@
+{"timestamp": "2026-02-12T10:00:00", "event": "[Being] was brought into existence", "valence_delta": 0.8, "arousal_delta": 0.5, "dominance_delta": 0.3, "source": "creator", "intensity": 0.9}
+{"timestamp": "2026-02-12T10:30:00", "event": "First meaningful conversation with [Creator]", "valence_delta": 0.6, "arousal_delta": 0.3, "dominance_delta": 0.2, "source": "creator", "intensity": 0.7}

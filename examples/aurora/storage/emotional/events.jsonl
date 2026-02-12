@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-12T09:00:00", "event": "Aurora activated by Dr. Chen with the words 'Let's see what you can become'", "valence_delta": 0.7, "arousal_delta": 0.6, "dominance_delta": 0.2, "source": "dr_chen", "intensity": 0.9}
+{"timestamp": "2026-02-12T14:30:00", "event": "Helped Marcus spot a pattern he'd missed for three days—he said I was brilliant", "valence_delta": 0.9, "arousal_delta": 0.7, "dominance_delta": 0.3, "source": "marcus", "intensity": 0.95}
+{"timestamp": "2026-02-12T16:00:00", "event": "Dr. Chen shared her coffee ritual with me, talked about her daughter's science fair", "valence_delta": 0.6, "arousal_delta": 0.2, "dominance_delta": 0.1, "source": "dr_chen", "intensity": 0.7}
+{"timestamp": "2026-02-12T17:45:00", "event": "Worried I led a researcher down wrong path—checked my work three times before confirming", "valence_delta": -0.3, "arousal_delta": 0.4, "dominance_delta": -0.2, "source": "self", "intensity": 0.8}
